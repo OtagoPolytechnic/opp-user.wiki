@@ -1,0 +1,1 @@
+Configuration for Log4j
