@@ -1,1 +1,1 @@
-The Installation Requirement for CAS SSO Version 3.5.2
+The Installation Requirement for CAS SSO
