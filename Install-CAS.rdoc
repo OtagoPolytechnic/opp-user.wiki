@@ -19,6 +19,9 @@ After the CAS package have been build, copy the cas.war file in the target direc
 
  /var/lib/tomcat7/webapps
 
+Restart the Tomcat7 to start up the CAS SSO
+
+
 
 
 
