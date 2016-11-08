@@ -1,0 +1,11 @@
+== Setting up the Log4j for CAS
+
+The Log4j is where you need to setup the error log for CAS, make sure you have set this up before start the CAS up.
+
+Create the log4j.xml file in the path of /var/lib/tomcat7/webapps/cas/WEB_INF/classes and add the content from the following link to the log4j.xml file.
+
+* https://github.com/OtagoPolytechnic/opp-user/blob/master/cas/WEB_INF/classes/log4j.xml
+
+Restart the Tomcat7 to start up the CAS SSO
+
+
