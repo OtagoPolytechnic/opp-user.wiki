@@ -1,0 +1,10 @@
+== Installing Java
+
+First, update your apt-get package index
+
+  sudo apt-get update, sudo apt-get dist-upgrade
+
+Then install the JAVA development kit package with apt-get
+
+  sudo apt-get install default-jdk
+
