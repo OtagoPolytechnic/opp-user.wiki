@@ -5,4 +5,4 @@ The problem with the CAS version 3.5.2 was couldn’t access the CAS web managem
 ### The idea for the solution of this problem
 
 * Ask Adon for the Configuration file from Richard and compare them with the one that is on the CAS server
-* Use the letsencrypt to setup the SSL for the Tomcat
+* Use the letsencrypt to setup the SSL/TLS Certificate for the Tomcat
